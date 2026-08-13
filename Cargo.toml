@@ -1,0 +1,10 @@
+[package]
+name = "demo-ranges"
+version = "0.1.0"
+edition = "2021"
+
+# Its own workspace root, deliberately. This crate is pushed to the scratch
+# repo and checked out under var/worktrees/ — which sits inside the forkit
+# repo — so without this line cargo walks up, finds forkit's workspace, and
+# `cargo test` in the agent's worktree fails before it ever meets the bug.
+[workspace]
