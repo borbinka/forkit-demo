@@ -24,5 +24,5 @@ An empty range is only ever the result of `high < low`.
 cargo test
 ```
 
-Three of the four tests fail today. The tests state the contract above and this
-README states it in prose; where they and the code disagree, the code is wrong.
+All four tests pass. The tests state the contract above and this README states
+it in prose; where they and the code disagree, the code is wrong.
