@@ -9,7 +9,7 @@
 /// `inclusive_range(1, 5)` is `[1, 2, 3, 4, 5]`. When `high < low` the range
 /// is empty.
 pub fn inclusive_range(low: i64, high: i64) -> Vec<i64> {
-    (low..high).collect()
+    (low..=high).collect()
 }
 
 /// How many integers `inclusive_range(low, high)` contains.
